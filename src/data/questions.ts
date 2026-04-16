@@ -115,7 +115,7 @@ export const questions: Question[] = [
   },
   {
     id: 17,
-    prompt: '¿A cuanto se amplio luego?',
+    prompt: '¿Cual fue el rango mas amplio de evacuación?',
     answer: '20 km.',
     difficulty: 'hard',
     category: 'context',
